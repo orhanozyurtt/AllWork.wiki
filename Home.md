@@ -1,16 +1,16 @@
 Sözlük <br>
-Example = örnek 
-PdfEx = ders kitabınızdaki örnekler 
-ForEx = for döngüsü örnekleri 
-GainCalc = gain Calculater = kazanç hesaplama
-BasicCalculater = temel hesaplayıcı - basit hesap makinesi 
-CalcSwitch = switch- case ile yapılan basit hesap makinesi 
-OddEven = Tek-Çift --> klavyeden girilen sayıların tek veya çift olup olmadığını kontrol eder
-PercentCalc = yüzde hesaplama programı
-Shopping = alışveriş ile ilgili if-else örneği
-Try = if else ile ilgili örnek projedir. incelemeyi ihmal etmeyin.
-UserLogin = kullancı girişi. İf-else proje ile ilgili proje.
-visitry = ekrana yazdırma kodu ile ilgili örnek. 
+Example = örnek <br>
+PdfEx = ders kitabınızdaki örnekler <br>
+ForEx = for döngüsü örnekleri <br>
+GainCalc = gain Calculater = kazanç hesaplama <br>
+BasicCalculater = temel hesaplayıcı - basit hesap makinesi <br>
+CalcSwitch = switch- case ile yapılan basit hesap makinesi <br>
+OddEven = Tek-Çift --> klavyeden girilen sayıların tek veya çift olup olmadığını kontrol eder <br>
+PercentCalc = yüzde hesaplama programı <br>
+Shopping = alışveriş ile ilgili if-else örneği <br>
+Try = if else ile ilgili örnek projedir. incelemeyi ihmal etmeyin. <br>
+UserLogin = kullancı girişi. İf-else proje ile ilgili proje. <br>
+visitry = ekrana yazdırma kodu ile ilgili örnek. <br> 
 
 
 
