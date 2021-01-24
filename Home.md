@@ -1,4 +1,4 @@
-Sözlük 
+Sözlük <br>
 Example = örnek 
 PdfEx = ders kitabınızdaki örnekler 
 ForEx = for döngüsü örnekleri 
